@@ -1,0 +1,95 @@
+{
+  "updatedAt": "2026-03-05T09:00:00Z",
+  "categories": [
+    {
+      "brand": "코카콜라",
+      "products": [
+        {
+          "name": "코카콜라 캔 355ml",
+          "size": "355ml",
+          "type": "캔",
+          "stores": [
+            { "store": "CU", "price": 1600, "event": null },
+            { "store": "GS25", "price": 1600, "event": null },
+            { "store": "세븐일레븐", "price": 1600, "event": null }
+          ]
+        },
+        {
+          "name": "코카콜라 PET 500ml",
+          "size": "500ml",
+          "type": "PET",
+          "stores": [
+            { "store": "CU", "price": 1800, "event": null },
+            { "store": "GS25", "price": 1800, "event": "1+1" },
+            { "store": "세븐일레븐", "price": 1800, "event": null }
+          ]
+        },
+        {
+          "name": "코카콜라 제로 캔 355ml",
+          "size": "355ml",
+          "type": "캔",
+          "stores": [
+            { "store": "CU", "price": 1600, "event": null },
+            { "store": "GS25", "price": 1600, "event": null },
+            { "store": "세븐일레븐", "price": 1600, "event": null }
+          ]
+        },
+        {
+          "name": "코카콜라 제로 PET 500ml",
+          "size": "500ml",
+          "type": "PET",
+          "stores": [
+            { "store": "CU", "price": 1800, "event": null },
+            { "store": "GS25", "price": 1800, "event": null },
+            { "store": "세븐일레븐", "price": 1800, "event": "1+1" }
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "펩시콜라",
+      "products": [
+        {
+          "name": "펩시콜라 캔 355ml",
+          "size": "355ml",
+          "type": "캔",
+          "stores": [
+            { "store": "CU", "price": 1500, "event": "1+1" },
+            { "store": "GS25", "price": 1500, "event": null },
+            { "store": "세븐일레븐", "price": 1500, "event": null }
+          ]
+        },
+        {
+          "name": "펩시콜라 PET 500ml",
+          "size": "500ml",
+          "type": "PET",
+          "stores": [
+            { "store": "CU", "price": 1700, "event": null },
+            { "store": "GS25", "price": 1700, "event": null },
+            { "store": "세븐일레븐", "price": 1700, "event": null }
+          ]
+        },
+        {
+          "name": "펩시 제로슈거 캔 355ml",
+          "size": "355ml",
+          "type": "캔",
+          "stores": [
+            { "store": "CU", "price": 1500, "event": null },
+            { "store": "GS25", "price": 1500, "event": "2+1" },
+            { "store": "세븐일레븐", "price": 1500, "event": null }
+          ]
+        },
+        {
+          "name": "펩시 제로슈거 PET 500ml",
+          "size": "500ml",
+          "type": "PET",
+          "stores": [
+            { "store": "CU", "price": 1700, "event": null },
+            { "store": "GS25", "price": 1700, "event": null },
+            { "store": "세븐일레븐", "price": 1700, "event": null }
+          ]
+        }
+      ]
+    }
+  ]
+}

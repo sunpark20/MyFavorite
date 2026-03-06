@@ -1,0 +1,44 @@
+{
+  "updatedAt": "2026-03-05T09:00:00Z",
+  "items": [
+    {
+      "store": "이마트",
+      "storeLogo": "emart",
+      "name": "이마트 신선한 특란 30구",
+      "price": 7980,
+      "unit": "30구",
+      "grade": "특란",
+      "url": "https://emart.ssg.com/search.ssg?query=계란30구",
+      "badge": "최저가"
+    },
+    {
+      "store": "홈플러스",
+      "storeLogo": "homeplus",
+      "name": "홈플러스 좋은상품 신선특란 30구",
+      "price": 7990,
+      "unit": "30구",
+      "grade": "특란",
+      "url": "https://mfront.homeplus.co.kr",
+      "badge": null
+    },
+    {
+      "store": "롯데마트",
+      "storeLogo": "lottemart",
+      "name": "온하루 대란 30구",
+      "price": 7990,
+      "unit": "30구",
+      "grade": "대란",
+      "url": "https://www.lotteon.com/search?keyword=계란30구",
+      "badge": null
+    }
+  ],
+  "history": [
+    { "date": "2026-02-27", "emart": 8100, "homeplus": 8200, "lottemart": 8100 },
+    { "date": "2026-02-28", "emart": 8050, "homeplus": 8100, "lottemart": 8100 },
+    { "date": "2026-03-01", "emart": 7990, "homeplus": 8000, "lottemart": 8000 },
+    { "date": "2026-03-02", "emart": 7990, "homeplus": 7990, "lottemart": 7990 },
+    { "date": "2026-03-03", "emart": 7980, "homeplus": 7990, "lottemart": 7990 },
+    { "date": "2026-03-04", "emart": 7980, "homeplus": 7990, "lottemart": 7990 },
+    { "date": "2026-03-05", "emart": 7980, "homeplus": 7990, "lottemart": 7990 }
+  ]
+}
